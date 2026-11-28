@@ -13,19 +13,19 @@ event_fighters2 =   ["Shara Magomedov", "Yaroslav Amosov", "Mario Pinto", "Jafel
 # ["", "", "", "", "", "", "7", "", "", "", "", "", "", ""]
 
 odds_fighters1 = [
-    2,  # Jiri Prochazka
-    2,  # Aljamain Sterling
-    2,  # Dan Hooker
-    2,  # Kyoji Horiguchi
-    2,  # Jared Cannonier
+    1.56,  # Israel Adesanya
+    1.53,  # Ian Machado Garry
+    3.13,  # Serghei Spivac
+    2.06,  # Bruno Silva
+    1.54,  # Marco Tulio
 ]
 
 odds_fighters2 = [
-    2,  # Navajo Stirling
-    2,  # Kevin Vallejos
-    2,  # Brian Ortega
-    2,  # Asu Almabayev
-    2,  # Ikram Aliskerov
+    2.27,  # Shara Magomedov
+    2.33,  # Yaroslav Amosov
+    1.30,  # Mario Pinto
+    1.69,  # Jafel Filho
+    2.31,  # JunYong Park
 ]
 
 hit = [-1, -1, -1, -1, -1]
