@@ -3,34 +3,36 @@ edge = -666
 min_winner_fights = 0
 min_loser_fights = 0
 
-event_date = "2026-12-05"
-event = "UFC Fight Night: Adesanya vs. Magomedov"
+event_date = "2026-12-12"
+event = "UFC 335: Oliveira vs. Lopes"
 
-event_fighters1 = ["Israel Adesanya", "Ian Machado Garry", "Bruno Silva", "Marco Tulio", "Luke Riley", "Mateusz Rebecki"]
+event_fighters1 = ["Charles Oliveira", "Alex Pereira", "Brandon Moreno", "Kyler Phillips", "Chase Hooper", "Chris Gutierrez", "Jacqueline Cavalcanti"]
 
-event_fighters2 =   ["Roman Kopylov", "Yaroslav Amosov", "Jafel Filho", "JunYong Park", "Gabriel Santos", "Elves Brener"]
+event_fighters2 =   ["Diego Lopes", "Sergei Pavlovich", "Charles Johnson", "Ethyn Ewing", "Chris Padilla", "Cody Haddon", "Michelle Montague]
 
 # ["", "", "", "", "", "", "7", "", "", "", "", "", "", ""]
 
 odds_fighters1 = [
-    1.57,  # Israel Adesanya
-    1.65,  # Ian Machado Garry
-    2.04,  # Bruno Silva
-    1.53,  # Marco Tulio
-    1.77,  # Luke Riley
-    1.72,  # Mateusz Rebecki
+    1.64,  # Charles Oliveira
+    2.55,  # Alex Pereira
+    1.44,  # Brandon Moreno
+    2.97,  # Kyler Phillips
+    2.68,  # Chase Hooper
+    3.28,  # Chris Gutierrez
+    2.17,  # Jacqueline Cavalcanti
 ]
 
 odds_fighters2 = [
-    2.26,  # Roman Kopylov
-    2.17,  # Yaroslav Amosov
-    1.73,  # Jafel Filho
-    2.38,  # JunYong Park
-    1.98,  # Gabriel Santos
-    2.05,  # Elves Brener
+    2.14,  # Diego Lopes
+    1.44,  # Sergei Pavlovich
+    2.55,  # Charles Johnson
+    1.33,  # Ethyn Ewing
+    1.40,  # Chris Padilla
+    1.28,  # Cody Haddon
+    1.63,  # Michelle Montague
 ]
 
-hit = [-1, -1, -1, -1, -1, -1]
+hit = [-1, -1, -1, -1, -1, -1, -1]
 
 event_accuracy = 0
 event_roi = 0
