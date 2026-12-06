@@ -8,7 +8,7 @@ event = "UFC 335: Oliveira vs. Lopes"
 
 event_fighters1 = ["Charles Oliveira", "Alex Pereira", "Brandon Moreno", "Kyler Phillips", "Chase Hooper", "Chris Gutierrez", "Jacqueline Cavalcanti"]
 
-event_fighters2 =   ["Diego Lopes", "Sergei Pavlovich", "Charles Johnson", "Ethyn Ewing", "Chris Padilla", "Cody Haddon", "Michelle Montague]
+event_fighters2 =   ["Diego Lopes", "Sergei Pavlovich", "Charles Johnson", "Ethyn Ewing", "Chris Padilla", "Cody Haddon", "Michelle Montague"]
 
 # ["", "", "", "", "", "", "7", "", "", "", "", "", "", ""]
 
