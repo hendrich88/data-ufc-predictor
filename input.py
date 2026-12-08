@@ -9,46 +9,54 @@ event = "UFC 335: Oliveira vs. Lopes"
 event_fighters1 = [
     "Charles Oliveira",
     "Alex Pereira",
-    "Brandon Moreno",
+    "King Green",
     "Kyler Phillips",
     "Chase Hooper",
     "Chris Gutierrez",
     "Jacqueline Cavalcanti",
+    "Malcolm Wellmaker",
+    "Angela Hill"
 ]
 
 event_fighters2 = [
     "Diego Lopes",
     "Sergei Pavlovich",
-    "Charles Johnson",
+    "Jared Gordon",
     "Ethyn Ewing",
     "Chris Padilla",
     "Cody Haddon",
     "Michelle Montague",
+    "John Yannis",
+    "Shanelle Dyer"
 ]
 
 # ["", "", "", "", "", "", "7", "", "", "", "", "", "", ""]
 
 odds_fighters1 = [
-    1.64,  # Charles Oliveira
-    2.55,  # Alex Pereira
-    1.44,  # Brandon Moreno
-    2.97,  # Kyler Phillips
-    2.68,  # Chase Hooper
-    3.28,  # Chris Gutierrez
-    2.17,  # Jacqueline Cavalcanti
+    1.66,  # Charles Oliveira
+    2.39,  # Alex Pereira
+    1.38,  # King Green
+    2.93,  # Kyler Phillips
+    2.38,  # Chase Hooper
+    3.34,  # Chris Gutierrez
+    2.23,  # Jacqueline Cavalcanti
+    1.54,  # Malcolm Wellmaker
+    2.75,  # Angela Hill
 ]
 
 odds_fighters2 = [
-    2.14,  # Diego Lopes
-    1.44,  # Sergei Pavlovich
-    2.55,  # Charles Johnson
-    1.33,  # Ethyn Ewing
-    1.40,  # Chris Padilla
-    1.28,  # Cody Haddon
-    1.63,  # Michelle Montague
+    2.11,  # Diego Lopes
+    1.50,  # Sergei Pavlovich
+    2.75,  # Jared Gordon
+    1.34,  # Ethyn Ewing
+    1.51,  # Chris Padilla
+    1.27,  # Cody Haddon
+    1.58,  # Michelle Montague
+    2.32,  # John Yannis
+    1.38,  # Shanelle Dyer
 ]
 
-hit = [-1, -1, -1, -1, -1, -1, -1]
+hit = [-1, -1, -1, -1, -1, -1, -1, -1, -1]
 
 event_accuracy = 0
 event_roi = 0
