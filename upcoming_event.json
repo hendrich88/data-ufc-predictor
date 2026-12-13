@@ -31,7 +31,7 @@
         "Grappling Defense": -0.05,
         "Finish Rate": -0.04
       },
-      "hit": -1
+      "hit": 0
     },
     {
       "winner": "Sergei Pavlovich",
@@ -59,7 +59,7 @@
         "Wrestling Defense": -0.12,
         "Finish Rate": -0.09
       },
-      "hit": -1
+      "hit": 0
     },
     {
       "winner": "King Green",
@@ -87,7 +87,7 @@
         "Wrestling Defense": -0.39,
         "Reach": -0.04
       },
-      "hit": -1
+      "hit": 0
     },
     {
       "winner": "Ethyn Ewing",
@@ -115,7 +115,7 @@
         "Complex Dominance (AI)": -0.24,
         "Grappling Defense": -0.09
       },
-      "hit": -1
+      "hit": 1
     },
     {
       "winner": "Chase Hooper",
@@ -171,7 +171,7 @@
         "Boxing Defense": 0.28,
         "Complex Dominance (AI)": -0.21
       },
-      "hit": -1
+      "hit": 1
     },
     {
       "winner": "Jacqueline Cavalcanti",
@@ -199,7 +199,7 @@
         "Grappling Attack": 0.42,
         "Reach": 0.1
       },
-      "hit": -1
+      "hit": 0
     },
     {
       "winner": "Malcolm Wellmaker",
@@ -227,7 +227,7 @@
         "Reach": 0.07,
         "Wrestling Attack": 0.03
       },
-      "hit": -1
+      "hit": 0
     },
     {
       "winner": "Shanelle Dyer",
@@ -255,7 +255,7 @@
         "Kickboxing Attack": 0.11,
         "Reach": -0.05
       },
-      "hit": -1
+      "hit": 0
     }
   ]
 }
