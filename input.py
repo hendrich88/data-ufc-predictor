@@ -3,60 +3,41 @@ edge = -666
 min_winner_fights = 0
 min_loser_fights = 0
 
-event_date = "2026-12-12"
-event = "UFC 335: Oliveira vs. Lopes"
+event_date = "2027-12-16"
+event = "UFC Fight Night: Rodriguez vs. Garcia"
 
-event_fighters1 = [
-    "Charles Oliveira",
-    "Alex Pereira",
-    "King Green",
-    "Kyler Phillips",
-    "Chase Hooper",
-    "Chris Gutierrez",
-    "Jacqueline Cavalcanti",
-    "Malcolm Wellmaker",
-    "Angela Hill"
-]
+event_fighters1 = ["Yair Rodriguez", "Chidi Njokuani", "Geoff Neal", "Ryan Spann", "Kennedy Nzechukwu", "Gilbert Urbina", "Diego Ferreira",
+                   "Sam Hughes", "", "", "", "", "", ""]
 
-event_fighters2 = [
-    "Diego Lopes",
-    "Sergei Pavlovich",
-    "Jared Gordon",
-    "Ethyn Ewing",
-    "Chris Padilla",
-    "Cody Haddon",
-    "Michelle Montague",
-    "John Yannis",
-    "Shanelle Dyer"
-]
+event_fighters2 = ["Steve Garcia", "Ignacio Bahamondes", "Chris Curtis", "Louie Sutherland", "Elisha Ellison", "Robert Valentin", "MarQuel Mederos",
+                   "Karolina Kowalkiewicz", "", "", "", "", "", ""]
 
 # ["", "", "", "", "", "", "7", "", "", "", "", "", "", ""]
 
 odds_fighters1 = [
-    1.66,  # Charles Oliveira
-    2.39,  # Alex Pereira
-    1.38,  # King Green
-    2.93,  # Kyler Phillips
-    2.38,  # Chase Hooper
-    3.34,  # Chris Gutierrez
-    2.23,  # Jacqueline Cavalcanti
-    1.54,  # Malcolm Wellmaker
-    2.75,  # Angela Hill
+    2.00,  # Yair Rodriguez
+    2.00,  # Chidi Njokuani
+    2.00,  # Geoff Neal
+    2.00,  # Ryan Spann
+    2.00,  # Kennedy Nzechukwu
+    2.00,  # Gilbert Urbina
+    2.00,  # Diego Ferreira
+    2.00,  # Sam Hughes
 ]
 
 odds_fighters2 = [
-    2.11,  # Diego Lopes
-    1.50,  # Sergei Pavlovich
-    2.75,  # Jared Gordon
-    1.34,  # Ethyn Ewing
-    1.51,  # Chris Padilla
-    1.27,  # Cody Haddon
-    1.58,  # Michelle Montague
-    2.32,  # John Yannis
-    1.38,  # Shanelle Dyer
+    2.00,  # Steve Garcia
+    2.00,  # Ignacio Bahamondes
+    2.00,  # Chris Curtis
+    2.00,  # Louie Sutherland
+    2.00,  # Elisha Ellison
+    2.00,  # Robert Valentin
+    2.00,  # MarQuel Mederos
+    2.00,  # Karolina Kowalkiewicz
 ]
 
-hit = [-1, -1, -1, -1, -1, -1, -1, -1, -1]
+hit = [-1, -1, -1, -1, -1, -1, -1, 
+       -1]
 
 event_accuracy = 0
 event_roi = 0
