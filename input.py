@@ -3,7 +3,7 @@ edge = -666
 min_winner_fights = 0
 min_loser_fights = 0
 
-event_date = "2027-12-16"
+event_date = "2027-01-16"
 event = "UFC Fight Night: Rodriguez vs. Garcia"
 
 event_fighters1 = ["Yair Rodriguez", "Chidi Njokuani", "Geoff Neal", "Ryan Spann", "Kennedy Nzechukwu", "Gilbert Urbina", "Diego Ferreira",
